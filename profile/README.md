@@ -88,7 +88,7 @@ In short, Hallmark Card Studio Deluxe combines **Hallmark’s legendary design e
 ---
 
 <p align="center">
-  <img src="https://media.imgcdn.org/repo/2023/03/hallmark-card-studio/scr2-Hallmark-Card-Studio-free-download.jpg" alt="Hallmark Card Templates" width="700">
+  <img src="https://purchase-software.com/wp-content/uploads/2022/04/Hallmark-Card-Studio-for-Mac-1.jpg" alt="Hallmark Card Templates" width="700">
 </p>
 
 ---
