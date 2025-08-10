@@ -61,7 +61,7 @@ In short, Hallmark Card Studio Deluxe combines **Hallmark’s legendary design e
 ---
 
 <p align="center">
-  <img src="https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6383/6383161_sd.jpg;maxHeight=828;maxWidth=400?format=webp" alt="Hallmark Card Studio Deluxe UI" width="720">
+  <img src="https://m.media-amazon.com/images/I/81DJunTroNL._AC_SL1500_.jpg" alt="Hallmark Card Studio Deluxe UI" width="720">
 </p>
 
 ---
