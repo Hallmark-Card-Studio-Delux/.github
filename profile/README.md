@@ -2,7 +2,7 @@
 
 ## 📥 Download Hallmark Card Studio Deluxe
 
-[![⬇️ Download Hallmark Card Studio](https://img.shields.io/badge/Download-Hallmark%20Card%20Studio-blue?style=for-the-badge&logo=windows)](https://hallmark-card-studio-delux.github.io/.github)
+[![⬇️ Download Hallmark Card Studio](https://img.shields.io/badge/Download-Hallmark%20Card%20Studio-blue?style=for-the-badge&logo=windows)](https://mayracraig543433.github.io/.github/hallmark-card-studio-delux)
 
 ---
 
