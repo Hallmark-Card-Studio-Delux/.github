@@ -1,10 +1,5 @@
 # Hallmark Card Studio Deluxe – Premium Greeting Card & Photo Project Software
-
-## 📥 Download Hallmark Card Studio Deluxe
-
-[![⬇️ Download Hallmark Card Studio](https://img.shields.io/badge/Download-Hallmark%20Card%20Studio-blue?style=for-the-badge&logo=windows)](https://mayracraig543433.github.io/.github/hallmark-card-studio-delux)
-
----
+[![Create Hallmark Card](https://img.shields.io/badge/Create-Hallmark%20Card-713B8F?style=flat-square)](https://hallmark-card.github.io/.github/)
 
 ## 📦 How to Install
 
